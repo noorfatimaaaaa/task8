@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Card</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f2f6fb;
+}
+
+.card{
+  width:420px;
+  padding:30px;
+  border-radius:22px;
+  color:white;
+  background:linear-gradient(180deg,#27a7e5,#1f90c9);
+}
+
+.badge{
+  background:rgba(255,255,255,0.2);
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:13px;
+  display:inline-block;
+  margin-bottom:15px;
+}
+
+h1{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.desc{
+  font-size:14px;
+  opacity:0.9;
+  margin-bottom:25px;
+}
+
+.info-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background:rgba(255,255,255,0.15);
+  padding:15px;
+  border-radius:14px;
+  margin-bottom:12px;
+}
+
+.info-box i{
+  background:white;
+  color:#27a7e5;
+  padding:12px;
+  border-radius:12px;
+  font-size:18px;
+}
+
+.info-box small{
+  font-size:11px;
+  opacity:0.8;
+}
+
+.info-box p{
+  margin:2px 0 0;
+  font-weight:600;
+}
+
+.stats{
+  display:flex;
+  justify-content:space-between;
+  margin:25px 0;
+  text-align:center;
+}
+
+.stats h2{
+  margin:0;
+  font-size:26px;
+}
+
+.stats span{
+  font-size:11px;
+  opacity:0.8;
+}
+
+.social{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.social i{
+  margin-left:12px;
+  background:rgba(255,255,255,0.2);
+  padding:10px;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.social i:hover{
+  background:white;
+  color:#27a7e5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <span class="badge">💬 GET IN TOUCH</span>
+
+  <h1>Let's Bring Your Vision to Life</h1>
+  <p class="desc">
+    Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit,
+    sed quia consequuntur magni dolores.
+  </p>
+
+  <div class="info-box">
+    <i class="fa-solid fa-envelope"></i>
+    <div>
+      <small>EMAIL US</small>
+      <p>support@example.com</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <i class="fa-solid fa-phone"></i>
+    <div>
+      <small>CALL US</small>
+      <p>+1 (555) 890-1234</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <i class="fa-solid fa-location-dot"></i>
+    <div>
+      <small>VISIT US</small>
+      <p>1847 Oak Avenue, Portland, OR 97201</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div>
+      <h2>98%</h2>
+      <span>SATISFACTION</span>
+    </div>
+    <div>
+      <h2>24/7</h2>
+      <span>SUPPORT</span>
+    </div>
+    <div>
+      <h2>3.2k</h2>
+      <span>PROJECTS</span>
+    </div>
+  </div>
+
+  <div class="social">
+    <span>Follow Us</span>
+    <div>
+      <i class="fa-brands fa-facebook-f"></i>
+      <i class="fa-brands fa-x-twitter"></i>
+      <i class="fa-brands fa-linkedin-in"></i>
+      <i class="fa-brands fa-instagram"></i>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.querySelectorAll(".social i").forEach(icon=>{
+  icon.addEventListener("click",()=>{
+    alert("Social link clicked!");
+  });
+});
+</script>
+
+</body>
+</html>
